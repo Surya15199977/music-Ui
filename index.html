@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Spotify Style Player (CSS)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="mp.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="logo">Spotify</div>
+    <nav>
+      <a class="active">Home</a>
+      <a>Search</a>
+      <a>Your Library</a>
+    </nav>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <h2 class="section-title">Now Playing</h2>
+
+    <!-- PLAY TOGGLE (ONLY ONE) -->
+    <input type="checkbox" id="play-toggle">
+
+    <!-- PLAYER -->
+    <section class="player">
+
+      <!-- ALBUM -->
+      <label for="play-toggle" class="album">
+        <img src="image.png" alt="Album Art">
+      </label>
+
+      <!-- INFO -->
+      <div class="info">
+        <h1>I Wanna Be Yours</h1>
+        <p>Lo-Fi Vibes</p>
+
+        <!-- PROGRESS -->
+        <div class="progress">
+          <span></span>
+        </div>
+
+        <!-- TIME -->
+        <div class="time">
+          <span class="current-time">0:00</span>
+          <span>3:18</span>
+        </div>
+
+        <!-- CONTROLS -->
+        <div class="controls">
+          <button>⏮</button>
+          <label for="play-toggle" class="play-btn"></label>
+          <button>⏭</button>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- LYRICS -->
+    <section class="lyrics">
+      <p class="fade">If you like your coffee hot</p>
+      <p class="fade">Let me be your coffee pot</p>
+      <p class="active">You call the shots, babe</p>
+      <p class="fade">I just wanna be yours</p>
+      <p class="fade">Secrets I have held in my heart</p>
+      <p class="fade">Are harder to hide than I thought</p>
+      
+
+    </section>
+
+  </main>
+</div>
+
+</body>
+</html>
